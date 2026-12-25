@@ -1,0 +1,1555 @@
+{
+  "summary": "All 88 pictures of this store were generated with AI. None of them is a photograph, and none shows a shoe that exists. No brand, designer or existing model was named or used as a reference. The people are not real, and no face is shown.",
+  "tool": "Higgsfield, with the models nano_banana_3 and seedream_5_5, at 2K. References were earlier pictures of this same series, so that a model keeps its shape and the paper its colour.",
+  "processing": "Shoes from the side, the turned shoes on the shelf and the care set were lifted off their paper together with their own shadow. `grain.webp`, the tile behind every page, is the grain of the paper in `measure`. All files were made smaller and converted to WebP by `scripts/pictures.mjs`. Every delivered file says in its own metadata that it was generated.",
+  "checked": "2026-12-24, by eye: shape, laces and stitches, and toes, fingers and legs in every picture with people. The foot picture was looked at in full size.",
+  "redistribution": "The pictures are part of this website. Check the terms of the tool for any other use.",
+  "photos": [
+    {
+      "file": "care-set.png",
+      "shows": "Cloth, wax and brush",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "0a0619d1-c072-42f5-aa69-43016b87dc35",
+      "date": "2026-12-24",
+      "time": "22:45 UTC",
+      "prompt": "Catalogue photograph of a small shoe care set on the paper: one round flat metal tin without any label or print, open, filled with pale yellow wax, its plain lid leaning on it; one wooden shoe brush with a pear wood body and dark horsehair bristles; one folded soft ochre cotton cloth. Neatly arranged in one row, seen from the side and slightly above, same light, paper and framing as the reference picture. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Everything sharp, real materials, small signs of use on the wood. No shoe. No text, no letters, no logo.",
+      "pictures": [
+        "care-set-1600.webp",
+        "care-set-480.webp",
+        "care-set-960.webp",
+        "care-set-side-1600.webp",
+        "care-set-side-2000.webp",
+        "care-set-side-480.webp",
+        "care-set-side-960.webp"
+      ],
+      "sha256": "1703186f1d9d841d801d3f69a872f0ecdaaa9268181f588f42ef9366a44960c3"
+    },
+    {
+      "file": "crake-oxblood-pair.png",
+      "shows": "Crake, chukka boot in ox-blood: the pair",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "12a19f0f-d3cb-4256-a3da-284e45a5a9a3",
+      "date": "2026-12-24",
+      "time": "22:43 UTC",
+      "prompt": "Edit the first picture: keep it exactly as it is (the same pair, the same shapes, seams, stitches, creases, positions, framing, the pale blue paper, the light and the shadows) and change only the colours of both shoes, so that they are the shoe in the second picture: the same leather colour, laces, thread, welt, sole and heel colours as there. Do not add or remove any part of the shoes. Photograph with natural highlights on the leather. No text, no logo.",
+      "pictures": [
+        "crake-oxblood-pair-1600.webp",
+        "crake-oxblood-pair-480.webp",
+        "crake-oxblood-pair-960.webp"
+      ],
+      "sha256": "1a3c5f677641960142064db3f73f8477921571c725f032277202bfe60624a291"
+    },
+    {
+      "file": "crake-oxblood-side.png",
+      "shows": "Crake, chukka boot in ox-blood: from the side",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "seedream_5_5",
+      "job": "28527778-6e0f-40b6-9032-d9ee3e1acdfa",
+      "date": "2026-12-24",
+      "time": "22:39 UTC",
+      "prompt": "Change only the colour of the leather in the first picture. The same shoe, made in ox-blood nubuck leather, a deep matt wine red, with dark wine red laces; keep the tan welt and the cream-white wedge sole. Match the leather colour to the shoe in the second picture. Everything else stays exactly as it is in the first picture: the shape, every seam, stitch, eyelet, strap and crease, the size and position of the shoe, the pale blue paper, the light and the shadow. It must look like a photograph of a real shoe, with natural highlights on the leather. No text, no logo.",
+      "pictures": [
+        "crake-oxblood-side-1600.webp",
+        "crake-oxblood-side-2000.webp",
+        "crake-oxblood-side-480.webp",
+        "crake-oxblood-side-960.webp"
+      ],
+      "sha256": "8944b7b4c9fbe81851d7b7b3bcc13d7b57b9ace0a781c2d03411d365f23adf9f"
+    },
+    {
+      "file": "crake-oxblood-worn.png",
+      "shows": "Crake, chukka boot in ox-blood: worn, no face",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "f4017b98-f47d-4243-bccc-d2cb217ac7f5",
+      "date": "2026-12-24",
+      "time": "23:07 UTC",
+      "prompt": "A person wearing the ox-blood chukka boot from the reference pictures, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel. Only the legs from just below the knee down to the feet are in the picture; the person wears olive cotton trousers that end at the top of the boots, walking to the left. Both shoes are complete and clearly seen, in proportion to the legs, in the middle of the picture. Low camera near the ground, 85 mm lens, f/8. The person stands on the blue paper. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real fashion catalogue photograph, natural cloth folds, natural skin. No face, no upper body, no hands, no text, no logo.",
+      "pictures": [
+        "crake-oxblood-worn-1600.webp",
+        "crake-oxblood-worn-480.webp",
+        "crake-oxblood-worn-960.webp"
+      ],
+      "sha256": "16d406a4b311f71da102a14ed956a29a069342e944ca3114c860ad3cb9fdd30c"
+    },
+    {
+      "file": "crake-stone-pair.png",
+      "shows": "Crake, chukka boot in stone: the pair",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "06ee1866-4236-4c25-93f6-a80bf42892c6",
+      "date": "2026-12-24",
+      "time": "22:40 UTC",
+      "prompt": "A matching pair of the chukka boot from the first reference picture, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel. Left and right shoe stand side by side on the paper, turned three-quarters towards the camera, toes pointing to the lower left, the nearer shoe slightly ahead. Camera looks down at about 35 degrees from the front left, 85 mm lens, f/11. The pair fills about 75 percent of the frame width, whole pair in frame, centred. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real product photograph, everything sharp, visible leather grain, small natural creases, true colours. No text, no letters, no logo, no label, no other objects.",
+      "pictures": [
+        "crake-stone-pair-1600.webp",
+        "crake-stone-pair-480.webp",
+        "crake-stone-pair-960.webp"
+      ],
+      "sha256": "8a49794a4a219d78e68a78f8570e162d20edd8725b6258a10d818d11fb00879e"
+    },
+    {
+      "file": "crake-stone-side.png",
+      "shows": "Crake, chukka boot in stone: from the side",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "6d67d873-fb23-430a-b9db-1eeee3549897",
+      "date": "2026-12-24",
+      "time": "22:38 UTC",
+      "prompt": "Catalogue photograph for a shoe shop. Take only the place from the first reference picture: the same seamless pale sky blue paper with no horizon, the same hard clear sun from the upper left, the same crisp dark blue shadow falling to the right of the heel and under the sole, the same 100 mm lens at f/11, the same camera height and distance, the same framing. The shoe is a different one: a chukka boot, ankle high (about 11 cm above the sole), in stone colour (pale warm greige) nubuck leather with a soft matt surface, plain round toe, open lacing with only two pairs of eyelets, off-white round cotton laces in a small bow, a wide curved side seam sewn with double stitching, a stitched leather welt, a thick cream-white rubber wedge sole that is flat underneath without a separate heel. ONE single shoe, exact side profile of its outer side, toe pointing left, standing flat and upright on the paper, seen side-on, the sole at the same height in the picture as in the reference, the shoe as long as in the reference. Real photograph: visible leather pores, small natural creases, real stitches, true colours, everything sharp. No text, no letters, no logo, no label, no props.",
+      "pictures": [
+        "crake-stone-side-1600.webp",
+        "crake-stone-side-2000.webp",
+        "crake-stone-side-480.webp",
+        "crake-stone-side-960.webp"
+      ],
+      "sha256": "75f2031ae3fbbd1b985cee917d420879cef6c6b5ebba3d4544fc9e294e896d79"
+    },
+    {
+      "file": "crake-stone-sole.png",
+      "shows": "Crake, chukka boot in stone: one shoe turned over",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "5a88e065-95ce-4bb1-a378-1597a25250db",
+      "date": "2026-12-24",
+      "time": "22:45 UTC",
+      "prompt": "A matching pair of the chukka boot from the first reference picture, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel. One shoe stands on the paper in side view in the lower half of the picture. The other shoe leans upright behind it with its underside turned to the camera, so the complete sole is visible from toe to heel: clean, new, plain, cream-white rubber with a few shallow wavy cross lines, without any letters or marks. 85 mm lens, f/11, camera slightly above. Everything inside the frame. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real product photograph, everything sharp, visible leather grain, small natural creases, true colours. No text, no letters, no logo, no label, no other objects.",
+      "pictures": [
+        "crake-stone-sole-1600.webp",
+        "crake-stone-sole-480.webp",
+        "crake-stone-sole-960.webp",
+        "crake-stone-sole-up-1600.webp",
+        "crake-stone-sole-up-480.webp",
+        "crake-stone-sole-up-960.webp"
+      ],
+      "sha256": "d3106b5a5e871e133e91324198b7797afc813b8d3853f0650aac71b01e40ed39"
+    },
+    {
+      "file": "crake-stone-worn.png",
+      "shows": "Crake, chukka boot in stone: worn, no face",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "dc0f612f-0773-4c91-a49a-734f344713cc",
+      "date": "2026-12-24",
+      "time": "22:45 UTC",
+      "prompt": "A person wearing the chukka boot from the first reference picture, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel. Only the legs from just below the knee down to the feet are in the picture; the person wears straight mid-blue jeans that end at the top of the boots, standing with one foot half a step ahead. Both shoes are complete and clearly seen, in proportion to the legs, in the middle of the picture. Low camera near the ground, 85 mm lens, f/8. The person stands on the blue paper. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real fashion catalogue photograph, natural cloth folds, natural skin. No face, no upper body, no hands, no text, no logo.",
+      "pictures": [
+        "crake-stone-worn-1600.webp",
+        "crake-stone-worn-480.webp",
+        "crake-stone-worn-960.webp"
+      ],
+      "sha256": "2aeaf13d78d9b9c4b6900efb75b6c722c64c523bf020aea7be6dfda1bcf03eee"
+    },
+    {
+      "file": "dipper-black-pair.png",
+      "shows": "Dipper, mule in black: the pair",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "18fc7a7c-6549-48cd-ba5c-af1cfba13d55",
+      "date": "2026-12-24",
+      "time": "22:43 UTC",
+      "prompt": "Edit the first picture: keep it exactly as it is (the same pair, the same shapes, seams, stitches, creases, positions, framing, the pale blue paper, the light and the shadows) and change only the colours of both shoes, so that they are the shoe in the second picture: the same leather colour, laces, thread, welt, sole and heel colours as there. Do not add or remove any part of the shoes. Photograph with natural highlights on the leather. No text, no logo.",
+      "pictures": [
+        "dipper-black-pair-1600.webp",
+        "dipper-black-pair-480.webp",
+        "dipper-black-pair-960.webp"
+      ],
+      "sha256": "ab23476d7d7f09c441320f640be04cb36c40fe3d9eb06d7c1c8d263cd5132aad"
+    },
+    {
+      "file": "dipper-black-side.png",
+      "shows": "Dipper, mule in black: from the side",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "acc11fb5-8c55-4c62-8eee-5856c40cd43c",
+      "date": "2026-12-24",
+      "time": "22:41 UTC",
+      "prompt": "Edit the first picture: recolour the leather only. The mule becomes black grained leather; the tan footbed and the brown sole stay. The upper is one plain closed piece exactly as in the first picture: no strap, no buckle, no opening, no holes. Every line, seam, stitch, crease and edge, the size and place of the shoe, the pale blue paper, the light and the shadow stay exactly as they are in the first picture. Match the black leather of the boot in the second picture. Photograph, natural highlights. No text, no logo.",
+      "pictures": [
+        "dipper-black-side-1600.webp",
+        "dipper-black-side-2000.webp",
+        "dipper-black-side-480.webp",
+        "dipper-black-side-960.webp"
+      ],
+      "sha256": "067c888916bb7e0cffbb15a6f9f326edbbb5edb25a10f119dd531da838b0f0d2"
+    },
+    {
+      "file": "dipper-black-worn.png",
+      "shows": "Dipper, mule in black: worn, no face",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "b5a1545f-c8d3-4fbc-88fb-5fc559d82730",
+      "date": "2026-12-24",
+      "time": "23:07 UTC",
+      "prompt": "A person wearing the black mule from the reference pictures, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel. Only the legs from just below the knee down to the feet are in the picture; the person wears light beige cotton trousers that end above the ankle and ecru wool socks, taking a step to the left. Both shoes are complete and clearly seen, in proportion to the legs, in the middle of the picture. Low camera near the ground, 85 mm lens, f/8. The person stands on the blue paper. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real fashion catalogue photograph, natural cloth folds, natural skin. No face, no upper body, no hands, no text, no logo.",
+      "pictures": [
+        "dipper-black-worn-1600.webp",
+        "dipper-black-worn-480.webp",
+        "dipper-black-worn-960.webp"
+      ],
+      "sha256": "438bbcee027243fca7849b81dae385d3c0e2fd141ce6c49c80ccfd75d2f7661d"
+    },
+    {
+      "file": "dipper-stone-pair.png",
+      "shows": "Dipper, mule in stone: the pair",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "11b6a885-c576-4c5e-8dab-08b051fe1d4f",
+      "date": "2026-12-24",
+      "time": "22:40 UTC",
+      "prompt": "A matching pair of the mule from the first reference picture, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel. Left and right shoe stand side by side on the paper, turned three-quarters towards the camera, toes pointing to the lower left, the nearer shoe slightly ahead. Camera looks down at about 35 degrees from the front left, 85 mm lens, f/11. The pair fills about 75 percent of the frame width, whole pair in frame, centred. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real product photograph, everything sharp, visible leather grain, small natural creases, true colours. No text, no letters, no logo, no label, no other objects.",
+      "pictures": [
+        "dipper-stone-pair-1600.webp",
+        "dipper-stone-pair-480.webp",
+        "dipper-stone-pair-960.webp"
+      ],
+      "sha256": "a11f91912a7b0fd42e3fb53184b2cfdab94efbcbc0f11e04f92ba75ccbdb245e"
+    },
+    {
+      "file": "dipper-stone-side.png",
+      "shows": "Dipper, mule in stone: from the side",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "2bf7c430-610d-41ac-9bf7-5739e8d2c916",
+      "date": "2026-12-24",
+      "time": "22:38 UTC",
+      "prompt": "Catalogue photograph for a shoe shop. Take only the place from the first reference picture: the same seamless pale sky blue paper with no horizon, the same hard clear sun from the upper left, the same crisp dark blue shadow falling to the right of the heel and under the sole, the same 100 mm lens at f/11, the same camera height and distance, the same framing. The shoe is a different one: a slip-on mule with a closed round toe and an open back, in stone colour (pale warm greige) grained leather, one piece upper cut high over the instep with a rolled edge and two parallel lines of stitching, a tan leather footbed with a slight heel cup, a flat 2.5 cm cork and rubber sole in dark brown, no buckle and no strap. ONE single shoe, exact side profile of its outer side, toe pointing left, standing flat and upright on the paper, seen side-on, the sole at the same height in the picture as in the reference, the shoe as long as in the reference. Real photograph: visible leather pores, small natural creases, real stitches, true colours, everything sharp. No text, no letters, no logo, no label, no props.",
+      "pictures": [
+        "dipper-stone-side-1600.webp",
+        "dipper-stone-side-2000.webp",
+        "dipper-stone-side-480.webp",
+        "dipper-stone-side-960.webp"
+      ],
+      "sha256": "81aa365e6a569b6dcd94726de9eb333c3e62d37ef2b2c898f8117b806c774087"
+    },
+    {
+      "file": "dipper-stone-top.png",
+      "shows": "Dipper, mule in stone: from above",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "4e519087-eb41-43a5-8f08-bc5121401333",
+      "date": "2026-12-24",
+      "time": "22:42 UTC",
+      "prompt": "A matching pair of the mule from the first reference picture, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel, seen from directly above. Left shoe on the left and right shoe on the right, mirror images of each other, a small gap between them, toes pointing to the top of the picture, standing on their soles. Camera straight down, 85 mm lens, f/11. The pair fills about 78 percent of the frame height. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real product photograph, everything sharp, visible leather grain, small natural creases, true colours. No text, no letters, no logo, no label, no other objects.",
+      "pictures": [
+        "dipper-stone-top-1600.webp",
+        "dipper-stone-top-480.webp",
+        "dipper-stone-top-960.webp"
+      ],
+      "sha256": "938f0d90cd4295e764fc937f5a757744650538226b3996c2c4379f3c7d91f1e8"
+    },
+    {
+      "file": "dipper-stone-worn.png",
+      "shows": "Dipper, mule in stone: worn, no face",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "1c5bd2b5-1bc6-40b3-9bc1-626e0d7ebf63",
+      "date": "2026-12-24",
+      "time": "22:45 UTC",
+      "prompt": "A person wearing the mule from the first reference picture, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel. Only the legs from just below the knee down to the feet are in the picture; the person wears charcoal cotton trousers that end above the ankle and grey socks, standing relaxed. Both shoes are complete and clearly seen, in proportion to the legs, in the middle of the picture. Low camera near the ground, 85 mm lens, f/8. The person stands on the blue paper. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real fashion catalogue photograph, natural cloth folds, natural skin. No face, no upper body, no hands, no text, no logo.",
+      "pictures": [
+        "dipper-stone-worn-1600.webp",
+        "dipper-stone-worn-480.webp",
+        "dipper-stone-worn-960.webp"
+      ],
+      "sha256": "3b1a182f3a61768800e8ea3e597fe80d79a9a2363e49c47dbb4988f3b6aab874"
+    },
+    {
+      "file": "finch-black-pair.png",
+      "shows": "Finch, bar shoe in black: the pair",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "e9d44271-e011-42d6-b9bb-d97b41cabaa1",
+      "date": "2026-12-24",
+      "time": "22:43 UTC",
+      "prompt": "Edit the first picture: keep it exactly as it is (the same pair, the same shapes, seams, stitches, creases, positions, framing, the pale blue paper, the light and the shadows) and change only the colours of both shoes, so that they are the shoe in the second picture: the same leather colour, laces, thread, welt, sole and heel colours as there. Do not add or remove any part of the shoes. Photograph with natural highlights on the leather. No text, no logo.",
+      "pictures": [
+        "finch-black-pair-1600.webp",
+        "finch-black-pair-480.webp",
+        "finch-black-pair-960.webp"
+      ],
+      "sha256": "ed109dfb7fed46a654d7630e483ec4cc5d4c0a50320c7a124fd6370d8820b2fb"
+    },
+    {
+      "file": "finch-black-side.png",
+      "shows": "Finch, bar shoe in black: from the side",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "seedream_5_5",
+      "job": "1018eb9f-cc94-4a0e-8c47-7944ddf7852b",
+      "date": "2026-12-24",
+      "time": "22:39 UTC",
+      "prompt": "Change only the colour of the leather in the first picture. The same shoe, made in smooth black leather with the same brass buckle, a black welt and a black heel; keep the tan lining. Match the leather colour to the shoe in the second picture. Everything else stays exactly as it is in the first picture: the shape, every seam, stitch, eyelet, strap and crease, the size and position of the shoe, the pale blue paper, the light and the shadow. It must look like a photograph of a real shoe, with natural highlights on the leather. No text, no logo.",
+      "pictures": [
+        "finch-black-side-1600.webp",
+        "finch-black-side-2000.webp",
+        "finch-black-side-480.webp",
+        "finch-black-side-960.webp"
+      ],
+      "sha256": "6db65c71062565beaa12485ea9a4c3f0a6fe7890f7a7fed6a6a43a8c4e091e26"
+    },
+    {
+      "file": "finch-black-worn.png",
+      "shows": "Finch, bar shoe in black: worn, no face",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "7438e6af-b30e-4981-bee0-f7d3d0033d16",
+      "date": "2026-12-24",
+      "time": "23:07 UTC",
+      "prompt": "A person wearing the black bar shoe from the reference pictures, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel. Only the legs from just below the knee down to the feet are in the picture; the person wears straight mid-blue jeans that end above the ankle and white cotton socks, walking to the left. Both shoes are complete and clearly seen, in proportion to the legs, in the middle of the picture. Low camera near the ground, 85 mm lens, f/8. The person stands on the blue paper. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real fashion catalogue photograph, natural cloth folds, natural skin. No face, no upper body, no hands, no text, no logo.",
+      "pictures": [
+        "finch-black-worn-1600.webp",
+        "finch-black-worn-480.webp",
+        "finch-black-worn-960.webp"
+      ],
+      "sha256": "49e8d0c290d820ebf7e4d38135771f06d2e29c0524266774bec2bbfe7153f9b3"
+    },
+    {
+      "file": "finch-oxblood-pair.png",
+      "shows": "Finch, bar shoe in ox-blood: the pair",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "5ea9273c-fd4c-42a3-b5ab-afbc541d09b8",
+      "date": "2026-12-24",
+      "time": "22:40 UTC",
+      "prompt": "A matching pair of the bar shoe from the first reference picture, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel. Left and right shoe stand side by side on the paper, turned three-quarters towards the camera, toes pointing to the lower left, the nearer shoe slightly ahead. Camera looks down at about 35 degrees from the front left, 85 mm lens, f/11. The pair fills about 75 percent of the frame width, whole pair in frame, centred. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real product photograph, everything sharp, visible leather grain, small natural creases, true colours. No text, no letters, no logo, no label, no other objects.",
+      "pictures": [
+        "finch-oxblood-pair-1600.webp",
+        "finch-oxblood-pair-480.webp",
+        "finch-oxblood-pair-960.webp"
+      ],
+      "sha256": "6e0318e53e042332e21a511a467922867384a64c8f476a14d01e7ca6702e5b29"
+    },
+    {
+      "file": "finch-oxblood-side.png",
+      "shows": "Finch, bar shoe in ox-blood: from the side",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "4011b9a5-32ee-47c9-9c60-0b551fed383d",
+      "date": "2026-12-24",
+      "time": "22:38 UTC",
+      "prompt": "Catalogue photograph for a shoe shop. Take only the place from the first reference picture: the same seamless pale sky blue paper with no horizon, the same hard clear sun from the upper left, the same crisp dark blue shadow falling to the right of the heel and under the sole, the same 100 mm lens at f/11, the same camera height and distance, the same framing. The shoe is a different one: a bar shoe (Mary Jane) in smooth ox-blood (deep wine red) leather, low cut over the foot with a rounded opening, a round plain toe, one narrow strap over the instep closed on the outer side with one small round plain brass buckle, tan leather lining, a stitched dark welt, a low dark brown stacked leather heel 2.5 cm high. ONE single shoe, exact side profile of its outer side, toe pointing left, standing flat and upright on the paper, seen side-on, the sole at the same height in the picture as in the reference, the shoe as long as in the reference. Real photograph: visible leather pores, small natural creases, real stitches, true colours, everything sharp. No text, no letters, no logo, no label, no props.",
+      "pictures": [
+        "finch-oxblood-side-1600.webp",
+        "finch-oxblood-side-2000.webp",
+        "finch-oxblood-side-480.webp",
+        "finch-oxblood-side-960.webp"
+      ],
+      "sha256": "6343d15111b814d9a4482f1c3e3722e52a212901a73011caf720bc511cf149e0"
+    },
+    {
+      "file": "finch-oxblood-top.png",
+      "shows": "Finch, bar shoe in ox-blood: from above",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "b47baa08-4cac-47f1-b83a-52e0752ce965",
+      "date": "2026-12-24",
+      "time": "22:42 UTC",
+      "prompt": "A matching pair of the bar shoe from the first reference picture, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel, seen from directly above. Left shoe on the left and right shoe on the right, mirror images of each other, a small gap between them, toes pointing to the top of the picture, standing on their soles. Camera straight down, 85 mm lens, f/11. The pair fills about 78 percent of the frame height. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real product photograph, everything sharp, visible leather grain, small natural creases, true colours. No text, no letters, no logo, no label, no other objects.",
+      "pictures": [
+        "finch-oxblood-top-1600.webp",
+        "finch-oxblood-top-480.webp",
+        "finch-oxblood-top-960.webp"
+      ],
+      "sha256": "5ec72bc724bfa134306083a9a1fca1996080290d25cfd1bf76fd0f31bd052c02"
+    },
+    {
+      "file": "finch-oxblood-worn.png",
+      "shows": "Finch, bar shoe in ox-blood: worn, no face",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "d2435906-5d57-4957-b752-dca592c1f783",
+      "date": "2026-12-24",
+      "time": "22:40 UTC",
+      "prompt": "A person wearing the bar shoe from the first reference picture, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel. Only the legs from just below the knee down to the feet are in the picture; the person wears a dark navy skirt at mid calf and thin ecru cotton socks, standing with one foot turned out. Both shoes are complete and clearly seen, in proportion to the legs, in the middle of the picture. Low camera near the ground, 85 mm lens, f/8. The person stands on the blue paper. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real fashion catalogue photograph, natural cloth folds, natural skin. No face, no upper body, no hands, no text, no logo.",
+      "pictures": [
+        "finch-oxblood-worn-1600.webp",
+        "finch-oxblood-worn-480.webp",
+        "finch-oxblood-worn-960.webp"
+      ],
+      "sha256": "683473668b55d36810db5b00649791a22332d3ca04c017fd3d89a464168e6104"
+    },
+    {
+      "file": "heron-black-pair.png",
+      "shows": "Heron, lace-up boot in black: the pair",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "83d5ed6b-97db-4859-b43f-5af24271d8b5",
+      "date": "2026-12-24",
+      "time": "22:43 UTC",
+      "prompt": "Edit the first picture: keep it exactly as it is (the same pair, the same shapes, seams, stitches, creases, positions, framing, the pale blue paper, the light and the shadows) and change only the colours of both shoes, so that they are the shoe in the second picture: the same leather colour, laces, thread, welt, sole and heel colours as there. Do not add or remove any part of the shoes. Photograph with natural highlights on the leather. No text, no logo.",
+      "pictures": [
+        "heron-black-pair-1600.webp",
+        "heron-black-pair-480.webp",
+        "heron-black-pair-960.webp"
+      ],
+      "sha256": "77cafcc2c29ca9f3bd31b74202da62698a97f172b62b9dc3d52d6793f94b1ddb"
+    },
+    {
+      "file": "heron-black-side.png",
+      "shows": "Heron, lace-up boot in black: from the side",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "seedream_5_5",
+      "job": "8402187a-2e6c-45bc-bdfc-4838d3bbe216",
+      "date": "2026-12-24",
+      "time": "22:39 UTC",
+      "prompt": "Change only the colour of the leather in the first picture. The same shoe, made in black oiled leather with a black padded collar, black laces, dull brass eyelets, a black welt and a black sole. Match the leather colour to the shoe in the second picture. Everything else stays exactly as it is in the first picture: the shape, every seam, stitch, eyelet, strap and crease, the size and position of the shoe, the pale blue paper, the light and the shadow. It must look like a photograph of a real shoe, with natural highlights on the leather. No text, no logo.",
+      "pictures": [
+        "heron-black-side-1600.webp",
+        "heron-black-side-2000.webp",
+        "heron-black-side-480.webp",
+        "heron-black-side-960.webp"
+      ],
+      "sha256": "290e666e23e66c22faa2caa2841ab0c0df0dc21177b3729f2582c675b92c3e9b"
+    },
+    {
+      "file": "heron-black-worn.png",
+      "shows": "Heron, lace-up boot in black: worn, no face",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "b4f044d8-7e24-4f0f-a451-abfe6651e367",
+      "date": "2026-12-24",
+      "time": "23:07 UTC",
+      "prompt": "A person wearing the black lace-up ankle boot from the reference pictures, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel. Only the legs from just below the knee down to the feet are in the picture; the person wears dark grey wool trousers with a turn-up resting on the top of the boots, standing relaxed with one foot half a step ahead. Both shoes are complete and clearly seen, in proportion to the legs, in the middle of the picture. Low camera near the ground, 85 mm lens, f/8. The person stands on the blue paper. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real fashion catalogue photograph, natural cloth folds, natural skin. No face, no upper body, no hands, no text, no logo.",
+      "pictures": [
+        "heron-black-worn-1600.webp",
+        "heron-black-worn-480.webp",
+        "heron-black-worn-960.webp"
+      ],
+      "sha256": "39778b197e3b7837b8691a64db60fdab1ec5b1e8194119c50ca67e4d77acb505"
+    },
+    {
+      "file": "heron-chestnut-near.png",
+      "shows": "Heron, lace-up boot in chestnut: close up",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "71418ba9-123a-4c8b-b8a6-6e994a532b54",
+      "date": "2026-12-24",
+      "time": "22:42 UTC",
+      "prompt": "Very close macro photograph of the lace-up ankle boot from the first reference picture, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel: only the front half of the shoe seen from the side and slightly above, the seam where the leather meets the sole running diagonally through the picture, showing leather pores and every stitch. 100 mm macro lens, f/8. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real product photograph, everything sharp, visible leather grain, small natural creases, true colours. No text, no letters, no logo, no label, no other objects.",
+      "pictures": [
+        "heron-chestnut-near-1600.webp",
+        "heron-chestnut-near-480.webp",
+        "heron-chestnut-near-960.webp"
+      ],
+      "sha256": "7f2743977c0193112c17825d71400fc6dd80ff4ab0aa4a261f58d74ab10ea9b7"
+    },
+    {
+      "file": "heron-chestnut-pair.png",
+      "shows": "Heron, lace-up boot in chestnut: the pair",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "19f1af70-180f-4a0c-bc88-1d139cfd59b1",
+      "date": "2026-12-24",
+      "time": "22:40 UTC",
+      "prompt": "A matching pair of the lace-up ankle boot from the first reference picture, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel. Left and right shoe stand side by side on the paper, turned three-quarters towards the camera, toes pointing to the lower left, the nearer shoe slightly ahead. Camera looks down at about 35 degrees from the front left, 85 mm lens, f/11. The pair fills about 75 percent of the frame width, whole pair in frame, centred. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real product photograph, everything sharp, visible leather grain, small natural creases, true colours. No text, no letters, no logo, no label, no other objects.",
+      "pictures": [
+        "heron-chestnut-pair-1600.webp",
+        "heron-chestnut-pair-480.webp",
+        "heron-chestnut-pair-960.webp"
+      ],
+      "sha256": "af6bca4ee4dcfa3698dccd5c5e755b73aecbc2a4d8cef1ef93b548908309c907"
+    },
+    {
+      "file": "heron-chestnut-side.png",
+      "shows": "Heron, lace-up boot in chestnut: from the side",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "e1c159d5-3736-4123-9d46-578e629e63a1",
+      "date": "2026-12-24",
+      "time": "22:38 UTC",
+      "prompt": "Catalogue photograph for a shoe shop. Take only the place from the first reference picture: the same seamless pale sky blue paper with no horizon, the same hard clear sun from the upper left, the same crisp dark blue shadow falling to the right of the heel and under the sole, the same 100 mm lens at f/11, the same camera height and distance, the same framing. The shoe is a different one: a lace-up ankle boot in chestnut brown oiled leather, shaft about 15 cm above the sole, plain round toe, seven pairs of small dull brass eyelets, flat dark brown laces tied in a small bow, a padded collar in darker brown leather, one vertical back strip, a stitched natural-colour leather welt, a dark brown rubber sole with a shallow tread and a low heel. ONE single shoe, exact side profile of its outer side, toe pointing left, standing flat and upright on the paper, seen side-on, the sole at the same height in the picture as in the reference, the shoe as long as in the reference. Real photograph: visible leather pores, small natural creases, real stitches, true colours, everything sharp. No text, no letters, no logo, no label, no props.",
+      "pictures": [
+        "heron-chestnut-side-1600.webp",
+        "heron-chestnut-side-2000.webp",
+        "heron-chestnut-side-480.webp",
+        "heron-chestnut-side-960.webp"
+      ],
+      "sha256": "6781eebe1e0db86deae3c3aaeebf1a24d4e9293208563e152275b99c07c260b0"
+    },
+    {
+      "file": "heron-chestnut-sole.png",
+      "shows": "Heron, lace-up boot in chestnut: one shoe turned over",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "313b7a88-0d4e-4a17-87b8-fcb5868ce067",
+      "date": "2026-12-24",
+      "time": "22:45 UTC",
+      "prompt": "A matching pair of the lace-up ankle boot from the first reference picture, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel. One shoe stands on the paper in side view in the lower half of the picture. The other shoe leans upright behind it with its underside turned to the camera, so the complete sole is visible from toe to heel: clean, new, plain, with a plain tread of straight, evenly spaced cross bars from side to side and nothing else, no stars, no crosses, without any letters or marks. 85 mm lens, f/11, camera slightly above. Everything inside the frame. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real product photograph, everything sharp, visible leather grain, small natural creases, true colours. No text, no letters, no logo, no label, no other objects.",
+      "pictures": [
+        "heron-chestnut-sole-1600.webp",
+        "heron-chestnut-sole-480.webp",
+        "heron-chestnut-sole-960.webp",
+        "heron-chestnut-sole-up-1600.webp",
+        "heron-chestnut-sole-up-480.webp",
+        "heron-chestnut-sole-up-960.webp"
+      ],
+      "sha256": "a3413ddd368c6248642361ae5e15f60b0ef5eba62c10d84419e142988cd5d1b1"
+    },
+    {
+      "file": "heron-chestnut-worn.png",
+      "shows": "Heron, lace-up boot in chestnut: worn, no face",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "c763b29f-90f9-4167-a429-9c2805c3928a",
+      "date": "2026-12-24",
+      "time": "22:40 UTC",
+      "prompt": "A person wearing the lace-up ankle boot from the first reference picture, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel. Only the legs from just below the knee down to the feet are in the picture; the person wears olive cotton work trousers with a turn-up resting on the top of the boots, thick cream wool socks just visible, taking a step to the left. Both shoes are complete and clearly seen, in proportion to the legs, in the middle of the picture. Low camera near the ground, 85 mm lens, f/8. The person stands on the blue paper. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real fashion catalogue photograph, natural cloth folds, natural skin. No face, no upper body, no hands, no text, no logo.",
+      "pictures": [
+        "heron-chestnut-worn-1600.webp",
+        "heron-chestnut-worn-480.webp",
+        "heron-chestnut-worn-960.webp"
+      ],
+      "sha256": "a3b84c6e1e002e69cf8be2eec279e1431c0e45db4ea34b412fdc105a7e0ffcf1"
+    },
+    {
+      "file": "jay-black-pair.png",
+      "shows": "Jay, loafer in black: the pair",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "5138b3c1-0ca4-4823-9621-1c182973ed81",
+      "date": "2026-12-24",
+      "time": "22:43 UTC",
+      "prompt": "Edit the first picture: keep it exactly as it is (the same pair, the same shapes, seams, stitches, creases, positions, framing, the pale blue paper, the light and the shadows) and change only the colours of both shoes, so that they are the shoe in the second picture: the same leather colour, laces, thread, welt, sole and heel colours as there. Do not add or remove any part of the shoes. Photograph with natural highlights on the leather. No text, no logo.",
+      "after": "colour of the leather made neutral black on this computer",
+      "pictures": [
+        "jay-black-pair-1600.webp",
+        "jay-black-pair-480.webp",
+        "jay-black-pair-960.webp"
+      ],
+      "sha256": "010eb76bca174d3e3edb7b33ee7f3f509a96cfe156c0ce27b1c9198e9891ce3d"
+    },
+    {
+      "file": "jay-black-side.png",
+      "shows": "Jay, loafer in black: from the side",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "58a3b8b6-8aba-48b9-b482-d452d8f639a9",
+      "date": "2026-12-24",
+      "time": "22:41 UTC",
+      "prompt": "Edit the first picture: recolour the leather only. The loafer becomes smooth black leather with black thread, black welt, black sole; the tan lining stays. The strap over the instep is one plain unbroken band, exactly as in the first picture, with no slot, no slit and no opening in it. Every line, seam, stitch, crease and edge, the size and place of the shoe, the pale blue paper, the light and the shadow stay exactly as they are in the first picture. Match the black leather of the boot in the second picture. Photograph, natural highlights. No text, no logo.",
+      "after": "colour of the leather made neutral black on this computer",
+      "pictures": [
+        "jay-black-side-1600.webp",
+        "jay-black-side-2000.webp",
+        "jay-black-side-480.webp",
+        "jay-black-side-960.webp"
+      ],
+      "sha256": "4ae87463f240b4bbcd68e32963df7a7224fd4f7d3c878e980f3905b241028749"
+    },
+    {
+      "file": "jay-black-worn.png",
+      "shows": "Jay, loafer in black: worn, no face",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "3e40223a-8d62-46fb-9f5a-b4d286eacafd",
+      "date": "2026-12-24",
+      "time": "23:07 UTC",
+      "prompt": "A person wearing the deep neutral black loafer from the reference pictures, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel. Only the legs from just below the knee down to the feet are in the picture; the person wears straight ecru cotton trousers ending above the ankle and thin white socks, standing with one foot turned out. Both shoes are complete and clearly seen, in proportion to the legs, in the middle of the picture. Low camera near the ground, 85 mm lens, f/8. The person stands on the blue paper. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real fashion catalogue photograph, natural cloth folds, natural skin. The leather is neutral black, not brown. The wide strap across the instep of each loafer is one plain unbroken band with no slot and no opening in it. No face, no upper body, no hands, no text, no logo.",
+      "after": "colour of the leather made neutral black on this computer",
+      "pictures": [
+        "jay-black-worn-1600.webp",
+        "jay-black-worn-480.webp",
+        "jay-black-worn-960.webp"
+      ],
+      "sha256": "f906dd81e70aaee649566d0a6c0ac4f1b29b644ced6754daf34c89a9755ce489"
+    },
+    {
+      "file": "jay-oxblood-pair.png",
+      "shows": "Jay, loafer in ox-blood: the pair",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "5f7b2242-9424-4890-9012-d2aa4dd0314f",
+      "date": "2026-12-24",
+      "time": "22:40 UTC",
+      "prompt": "A matching pair of the loafer from the first reference picture, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel. Left and right shoe stand side by side on the paper, turned three-quarters towards the camera, toes pointing to the lower left, the nearer shoe slightly ahead. Camera looks down at about 35 degrees from the front left, 85 mm lens, f/11. The pair fills about 75 percent of the frame width, whole pair in frame, centred. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real product photograph, everything sharp, visible leather grain, small natural creases, true colours. No text, no letters, no logo, no label, no other objects.",
+      "pictures": [
+        "jay-oxblood-pair-1600.webp",
+        "jay-oxblood-pair-480.webp",
+        "jay-oxblood-pair-960.webp"
+      ],
+      "sha256": "1e0ff1e54f78f857b5d35f3a03c57416783d9d05fb39bd41903dfb171e68015f"
+    },
+    {
+      "file": "jay-oxblood-side.png",
+      "shows": "Jay, loafer in ox-blood: from the side",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "21c00916-f06a-402c-a1fe-c52d2cd5f3ef",
+      "date": "2026-12-24",
+      "time": "22:38 UTC",
+      "prompt": "Catalogue photograph for a shoe shop. Take only the place from the first reference picture: the same seamless pale sky blue paper with no horizon, the same hard clear sun from the upper left, the same crisp dark blue shadow falling to the right of the heel and under the sole, the same 100 mm lens at f/11, the same camera height and distance, the same framing. The shoe is a different one: a loafer in polished ox-blood (deep wine red) leather, round moc toe with a raised hand-stitched seam, one plain wide leather strap across the instep with a single line of stitching along each edge and no cut-out and no metal, tan leather lining, a stitched dark welt, a thin dark brown leather sole with a low stacked leather heel. ONE single shoe, exact side profile of its outer side, toe pointing left, standing flat and upright on the paper, seen side-on, the sole at the same height in the picture as in the reference, the shoe as long as in the reference. Real photograph: visible leather pores, small natural creases, real stitches, true colours, everything sharp. No text, no letters, no logo, no label, no props.",
+      "pictures": [
+        "jay-oxblood-side-1600.webp",
+        "jay-oxblood-side-2000.webp",
+        "jay-oxblood-side-480.webp",
+        "jay-oxblood-side-960.webp"
+      ],
+      "sha256": "69917b1696210544992578c946ee97416139dee200a789d8f8e031e9f23b362b"
+    },
+    {
+      "file": "jay-oxblood-sole.png",
+      "shows": "Jay, loafer in ox-blood: one shoe turned over",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "1e1e24ce-0a45-42a0-9cc7-e76eb2c132d6",
+      "date": "2026-12-24",
+      "time": "22:45 UTC",
+      "prompt": "A matching pair of the loafer from the first reference picture, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel. One shoe stands on the paper in side view in the lower half of the picture. The other shoe leans upright behind it with its underside turned to the camera, so the complete sole is visible from toe to heel: clean, new, smooth dark brown leather with one thin stitched line around the edge and a small rubber heel piece, without any letters or marks. 85 mm lens, f/11, camera slightly above. Everything inside the frame. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real product photograph, everything sharp, visible leather grain, small natural creases, true colours. No text, no letters, no logo, no label, no other objects. The strap over the instep is one plain unbroken band with no slot.",
+      "pictures": [
+        "jay-oxblood-sole-1600.webp",
+        "jay-oxblood-sole-480.webp",
+        "jay-oxblood-sole-960.webp",
+        "jay-oxblood-sole-up-1600.webp",
+        "jay-oxblood-sole-up-480.webp",
+        "jay-oxblood-sole-up-960.webp"
+      ],
+      "sha256": "7bc00d1b74cfb907898deb037f833c65f49edbae0277f11f2e08303328f9e36f"
+    },
+    {
+      "file": "jay-oxblood-top.png",
+      "shows": "Jay, loafer in ox-blood: from above",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "0dcdb9fd-66b7-427f-a79b-7bdd9a4539c9",
+      "date": "2026-12-24",
+      "time": "22:45 UTC",
+      "prompt": "Edit the first picture: on both loafers the band across the instep is one plain unbroken strip of leather, exactly as on the loafers in the second picture. Remove the curved slot in the band and close the leather there, smooth, with the two lines of stitching along the edges. Everything else stays exactly as it is.",
+      "pictures": [
+        "jay-oxblood-top-1600.webp",
+        "jay-oxblood-top-480.webp",
+        "jay-oxblood-top-960.webp"
+      ],
+      "sha256": "295e70ce11b002ed688d734e7bf4cf1f900f3e23f2ddc3a75cbf244fbb4087cc"
+    },
+    {
+      "file": "jay-oxblood-worn.png",
+      "shows": "Jay, loafer in ox-blood: worn, no face",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "e92e9d2e-9376-4510-a826-e2bf937df75e",
+      "date": "2026-12-24",
+      "time": "22:43 UTC",
+      "prompt": "A person wearing the loafer from the first reference picture, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel. Only the legs from just below the knee down to the feet are in the picture; the person wears light grey wool trousers ending above the ankle, bare ankles, standing with feet slightly crossed. Both shoes are complete and clearly seen, in proportion to the legs, in the middle of the picture. Low camera near the ground, 85 mm lens, f/8. The person stands on the blue paper. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real fashion catalogue photograph, natural cloth folds, natural skin. The wide strap across the instep of each loafer is one plain unbroken band with no slot and no opening in it. No face, no upper body, no hands, no text, no logo.",
+      "pictures": [
+        "jay-oxblood-worn-1600.webp",
+        "jay-oxblood-worn-480.webp",
+        "jay-oxblood-worn-960.webp"
+      ],
+      "sha256": "ba13090157c4f20e752db4134c6fa6493d77eb0e7fc7ce5d8e66c46f222b6519"
+    },
+    {
+      "file": "legs-tall.png",
+      "shows": "Two people from the knee down, in Wren and Finch",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "6a31fccc-367c-4e53-8e7b-516bdd230e29",
+      "date": "2026-12-24",
+      "time": "22:43 UTC",
+      "prompt": "Wide fashion catalogue photograph: two people stand and walk side by side in one row on blue paper, only their legs from the knee down are in the picture. From left to right: first, a person in turned-up indigo jeans and ecru socks wearing the chestnut derby shoes (picture 1), taking a step; second, a person in a navy cotton skirt at mid calf and ecru socks wearing the ox-blood bar shoes (picture 2). The shoes fill the lower half of the picture. Every shoe is exactly the shoe of its reference picture, same shape, colour, seams, laces, straps and sole. All shoes are complete, sharp and in natural proportion to the legs; every person has exactly two legs and two feet. Low camera at ankle height, 70 mm lens, f/11. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Natural cloth folds and skin. No faces, no upper bodies, no hands, no text, no logo.",
+      "pictures": [
+        "legs-tall-1600.webp",
+        "legs-tall-1817.webp",
+        "legs-tall-480.webp",
+        "legs-tall-960.webp"
+      ],
+      "sha256": "00bc2b0c04797ef1c65c704c4a002e6fb38372d9ffb1ac517148798119d9c04f"
+    },
+    {
+      "file": "legs-wide.png",
+      "shows": "Four people from the knee down, in Finch, Wren, Rook and Swift",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "088b3ac5-b316-49b9-a6c4-eee678ee933f",
+      "date": "2026-12-24",
+      "time": "22:43 UTC",
+      "prompt": "Wide fashion catalogue photograph: four people stand and walk side by side in one row on blue paper, only their legs from the knee down are in the picture. From left to right: first, a person in a navy cotton skirt at mid calf and ecru socks wearing the ox-blood bar shoes (picture 1); second, a person in turned-up indigo jeans wearing the chestnut derby shoes (picture 2); third, a person in ecru trousers wearing the black Chelsea boots (picture 3); fourth, a person in wide olive cotton trousers and white socks wearing the stone trainers (picture 4). Relaxed, slightly different steps, clear space between the people. Every shoe is exactly the shoe of its reference picture, same shape, colour, seams, laces, straps and sole. All shoes are complete, sharp and in natural proportion to the legs; every person has exactly two legs and two feet. Low camera at ankle height, 70 mm lens, f/11. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Natural cloth folds and skin. No faces, no upper bodies, no hands, no text, no logo.",
+      "pictures": [
+        "legs-wide-1600.webp",
+        "legs-wide-2400.webp",
+        "legs-wide-480.webp",
+        "legs-wide-960.webp"
+      ],
+      "sha256": "24e07a8459924a119adf521ffec27ebe54d58daba455686bb33cc712f64a7b13"
+    },
+    {
+      "file": "linnet-black-pair.png",
+      "shows": "Linnet, sandal in black: the pair",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "b865b334-472e-4622-8c9f-c93d7701620a",
+      "date": "2026-12-24",
+      "time": "22:43 UTC",
+      "prompt": "Edit the first picture: keep it exactly as it is (the same pair, the same shapes, seams, stitches, creases, positions, framing, the pale blue paper, the light and the shadows) and change only the colours of both shoes, so that they are the shoe in the second picture: the same leather colour, laces, thread, welt, sole and heel colours as there. Do not add or remove any part of the shoes. Photograph with natural highlights on the leather. No text, no logo.",
+      "pictures": [
+        "linnet-black-pair-1600.webp",
+        "linnet-black-pair-480.webp",
+        "linnet-black-pair-960.webp"
+      ],
+      "sha256": "360fbe441616d0e6ea603c4df468fd2b27a632717b176f0ccc53c7d0061fd2e8"
+    },
+    {
+      "file": "linnet-black-side.png",
+      "shows": "Linnet, sandal in black: from the side",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "seedream_5_5",
+      "job": "fced97c3-f5cd-4d8b-9fdd-5a541240c167",
+      "date": "2026-12-24",
+      "time": "22:39 UTC",
+      "prompt": "Change only the colour of the leather in the first picture. The same shoe, made in smooth black leather straps with the same brass buckle; keep the tan footbed; dark sole. Match the leather colour to the shoe in the second picture. Everything else stays exactly as it is in the first picture: the shape, every seam, stitch, eyelet, strap and crease, the size and position of the shoe, the pale blue paper, the light and the shadow. It must look like a photograph of a real shoe, with natural highlights on the leather. No text, no logo.",
+      "pictures": [
+        "linnet-black-side-1600.webp",
+        "linnet-black-side-2000.webp",
+        "linnet-black-side-480.webp",
+        "linnet-black-side-960.webp"
+      ],
+      "sha256": "5420509099bc9de4cce8f840f548f1b3377ce683fc68fc73b92d7e11dbe59a5f"
+    },
+    {
+      "file": "linnet-black-worn.png",
+      "shows": "Linnet, sandal in black: worn, no face",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "b14176b6-48b3-43e0-aed8-79fba35709a3",
+      "date": "2026-12-24",
+      "time": "23:07 UTC",
+      "prompt": "A person wearing the black sandal from the reference pictures, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel. Only the legs from just below the knee down to the feet are in the picture; the person wears wide white linen trousers that end above the ankle, bare feet in the sandals, five natural toes on each foot, standing relaxed. Both shoes are complete and clearly seen, in proportion to the legs, in the middle of the picture. Low camera near the ground, 85 mm lens, f/8. The person stands on the blue paper. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real fashion catalogue photograph, natural cloth folds, natural skin. No face, no upper body, no hands, no text, no logo.",
+      "pictures": [
+        "linnet-black-worn-1600.webp",
+        "linnet-black-worn-480.webp",
+        "linnet-black-worn-960.webp"
+      ],
+      "sha256": "8fc5344f06e8881b2a4dc12b155dd463dfed4ef8f34285dab98747826830916f"
+    },
+    {
+      "file": "linnet-chestnut-pair.png",
+      "shows": "Linnet, sandal in chestnut: the pair",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "d97cfdc5-5eff-4a97-b4a1-4b6ae51f394f",
+      "date": "2026-12-24",
+      "time": "22:40 UTC",
+      "prompt": "A matching pair of the crossed-strap sandal from the first reference picture, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel. Left and right shoe stand side by side on the paper, turned three-quarters towards the camera, toes pointing to the lower left, the nearer shoe slightly ahead. Camera looks down at about 35 degrees from the front left, 85 mm lens, f/11. The pair fills about 75 percent of the frame width, whole pair in frame, centred. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real product photograph, everything sharp, visible leather grain, small natural creases, true colours. No text, no letters, no logo, no label, no other objects.",
+      "pictures": [
+        "linnet-chestnut-pair-1600.webp",
+        "linnet-chestnut-pair-480.webp",
+        "linnet-chestnut-pair-960.webp"
+      ],
+      "sha256": "e7cb2258e0cba44ea9b7bd179ec1bec5c939072d31d40131c7fe4a915164039d"
+    },
+    {
+      "file": "linnet-chestnut-side.png",
+      "shows": "Linnet, sandal in chestnut: from the side",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "25073d74-bc7d-4716-895d-9268aa457b76",
+      "date": "2026-12-24",
+      "time": "22:38 UTC",
+      "prompt": "Catalogue photograph for a shoe shop. Take only the place from the first reference picture: the same seamless pale sky blue paper with no horizon, the same hard clear sun from the upper left, the same crisp dark blue shadow falling to the right of the heel and under the sole, the same 100 mm lens at f/11, the same camera height and distance, the same framing. The shoe is a different one: a flat leather sandal in chestnut brown leather with an open toe: two wide smooth straps that cross each other over the foot, a slim strap around the heel closed at the outer ankle with one small plain rectangular brass buckle, a shaped tan leather footbed with a stitched edge, a thin dark brown rubber sole. ONE single shoe, exact side profile of its outer side, toe pointing left, standing flat and upright on the paper, seen side-on, the sole at the same height in the picture as in the reference, the shoe as long as in the reference. Real photograph: visible leather pores, small natural creases, real stitches, true colours, everything sharp. No text, no letters, no logo, no label, no props.",
+      "pictures": [
+        "linnet-chestnut-side-1600.webp",
+        "linnet-chestnut-side-2000.webp",
+        "linnet-chestnut-side-480.webp",
+        "linnet-chestnut-side-960.webp"
+      ],
+      "sha256": "b8f96e61452e8826f192277e1fde5a2e49c206d1c8752bb55606550d692e55ea"
+    },
+    {
+      "file": "linnet-chestnut-worn.png",
+      "shows": "Linnet, sandal in chestnut: worn, no face",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "f88574a1-f1c9-46ca-a9fc-0fe48072964f",
+      "date": "2026-12-24",
+      "time": "22:40 UTC",
+      "prompt": "A person wearing the crossed-strap sandal from the first reference picture, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel. Only the legs from just below the knee down to the feet are in the picture; the person wears a bare lower leg under the hem of a white linen skirt at mid calf, natural feet with short plain nails, standing with weight on one foot. Both shoes are complete and clearly seen, in proportion to the legs, in the middle of the picture. Low camera near the ground, 85 mm lens, f/8. The person stands on the blue paper. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real fashion catalogue photograph, natural cloth folds, natural skin. No face, no upper body, no hands, no text, no logo.",
+      "pictures": [
+        "linnet-chestnut-worn-1600.webp",
+        "linnet-chestnut-worn-480.webp",
+        "linnet-chestnut-worn-960.webp"
+      ],
+      "sha256": "962f256cbc1f6bb08696b9c89a443bfb119e4f6741bb4a2849f5595670e8d191"
+    },
+    {
+      "file": "measure.png",
+      "shows": "A foot on a sheet of paper, and a hand with a pencil",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "712e89de-09ec-47cd-a64b-515051161920",
+      "date": "2026-12-24",
+      "time": "23:08 UTC",
+      "prompt": "Photograph from directly above. A bare left foot stands in the middle of a plain white sheet of paper that lies on pale sky blue paper, heel at the bottom, toes pointing up; the big toe is the longest toe. A straight short pencil line touches the tip of the big toe, a second straight short pencil line touches the back of the heel. The leg rises towards the camera and leaves the picture at the bottom edge. A hand comes in from the right edge of the picture, far from the toes, and rests flat and closed on the blue paper beside the sheet, loosely holding a wooden pencil; the hand does not cover the sheet and its shadow does not fall on the sheet. The sheet is whole and flat with four straight clean edges. The blue paper is the same blue as in the reference picture, even, no horizon line. Clear midday sun from the upper left, one simple soft-edged shadow to the lower right of the foot. Real skin, exactly five natural toes, five fingers. No face, no ruler, no numbers, no text.",
+      "pictures": [
+        "measure-1600.webp",
+        "measure-2400.webp",
+        "measure-480.webp",
+        "measure-960.webp",
+        "grain.webp"
+      ],
+      "sha256": "91246e50f321b935116a25b9df8a5169308749eb1412ce4e00db87d4c2db26b0"
+    },
+    {
+      "file": "merlin-black-pair.png",
+      "shows": "Merlin, tall boot in black: the pair",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "974605ae-4b60-4920-a19c-2e5fbe693347",
+      "date": "2026-12-24",
+      "time": "22:40 UTC",
+      "prompt": "A matching pair of the tall boot from the first reference picture, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel. Left and right shoe stand side by side on the paper, turned three-quarters towards the camera, toes pointing to the lower left, the nearer shoe slightly ahead. Camera looks down at about 35 degrees from the front left, 85 mm lens, f/11. The pair fills about 75 percent of the frame width, whole pair in frame, centred. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real product photograph, everything sharp, visible leather grain, small natural creases, true colours. No text, no letters, no logo, no label, no other objects.",
+      "pictures": [
+        "merlin-black-pair-1600.webp",
+        "merlin-black-pair-480.webp",
+        "merlin-black-pair-960.webp"
+      ],
+      "sha256": "7891d1944c4c240e1da011dad5a0b797e699719cf4858bd7a113cdd3273e6442"
+    },
+    {
+      "file": "merlin-black-side.png",
+      "shows": "Merlin, tall boot in black: from the side",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "b34722d2-60bb-45ff-9193-10a4a9f83ca8",
+      "date": "2026-12-24",
+      "time": "22:38 UTC",
+      "prompt": "Catalogue photograph for a shoe shop. Take only the place from the first reference picture: the same seamless pale sky blue paper with no horizon, the same hard clear sun from the upper left, the same crisp dark blue shadow falling to the right of the heel and under the sole, the same 100 mm lens at f/11, the same camera height and distance, the same framing. The shoe is a different one: a tall pull-on boot in smooth black leather, straight shaft reaching just below the knee (about 34 cm tall), plain round toe, two leather pull loops at the top, one long vertical side seam, soft creases at the ankle, a stitched black welt, a black rubber sole with a low 2.5 cm heel. ONE single shoe, exact side profile of its outer side, toe pointing left, standing flat and upright on the paper, seen side-on, the whole tall boot in the frame with air above it, a little further from the camera. Real photograph: visible leather pores, small natural creases, real stitches, true colours, everything sharp. No text, no letters, no logo, no label, no props.",
+      "pictures": [
+        "merlin-black-side-1318.webp",
+        "merlin-black-side-480.webp",
+        "merlin-black-side-960.webp"
+      ],
+      "sha256": "83e3f4887e9493c16ab8ffdb01c8e696e7968f7055fb65a0f63bc1b8e01645f5"
+    },
+    {
+      "file": "merlin-black-worn.png",
+      "shows": "Merlin, tall boot in black: worn, no face",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "69f97c88-4be6-452b-aa16-614ebe665275",
+      "date": "2026-12-24",
+      "time": "22:40 UTC",
+      "prompt": "A person wearing the tall boot from the first reference picture, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel. Only the legs from just below the knee down to the feet are in the picture; the person wears the hem of an ecru wool dress just below the knee, standing, one foot half a step ahead. Both shoes are complete and clearly seen, in proportion to the legs, in the middle of the picture. Low camera near the ground, 85 mm lens, f/8. The person stands on the blue paper. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real fashion catalogue photograph, natural cloth folds, natural skin. No face, no upper body, no hands, no text, no logo.",
+      "pictures": [
+        "merlin-black-worn-1600.webp",
+        "merlin-black-worn-480.webp",
+        "merlin-black-worn-960.webp"
+      ],
+      "sha256": "f1d141e4af957b407ca8aec322e5ddac59c7651707d9992c532b614de9366a11"
+    },
+    {
+      "file": "merlin-chestnut-pair.png",
+      "shows": "Merlin, tall boot in chestnut: the pair",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "1c315d62-abff-41d4-9a7d-e28a464cbc35",
+      "date": "2026-12-24",
+      "time": "22:43 UTC",
+      "prompt": "Edit the first picture: keep it exactly as it is (the same pair, the same shapes, seams, stitches, creases, positions, framing, the pale blue paper, the light and the shadows) and change only the colours of both shoes, so that they are the shoe in the second picture: the same leather colour, laces, thread, welt, sole and heel colours as there. Do not add or remove any part of the shoes. Photograph with natural highlights on the leather. No text, no logo.",
+      "pictures": [
+        "merlin-chestnut-pair-1600.webp",
+        "merlin-chestnut-pair-480.webp",
+        "merlin-chestnut-pair-960.webp"
+      ],
+      "sha256": "e8286b5a17543654e866eeb908636f224cce2fa0972af351501ce3a79fb7f7ff"
+    },
+    {
+      "file": "merlin-chestnut-side.png",
+      "shows": "Merlin, tall boot in chestnut: from the side",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "seedream_5_5",
+      "job": "bc6a9e3f-8b72-4be6-9a79-3f969a464336",
+      "date": "2026-12-24",
+      "time": "22:39 UTC",
+      "prompt": "Change only the colour of the leather in the first picture. The same shoe, made in chestnut brown leather with chestnut pull loops, a brown welt and a dark brown sole and heel. Match the leather colour to the shoe in the second picture. Everything else stays exactly as it is in the first picture: the shape, every seam, stitch, eyelet, strap and crease, the size and position of the shoe, the pale blue paper, the light and the shadow. It must look like a photograph of a real shoe, with natural highlights on the leather. No text, no logo.",
+      "pictures": [
+        "merlin-chestnut-side-1353.webp",
+        "merlin-chestnut-side-480.webp",
+        "merlin-chestnut-side-960.webp"
+      ],
+      "sha256": "17073acf665f8aa3dc4795a1cecf6099f450deebb7a2e1303bef5e068d18af7d"
+    },
+    {
+      "file": "merlin-chestnut-worn.png",
+      "shows": "Merlin, tall boot in chestnut: worn, no face",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "e7cef5c7-3ac8-4754-b673-c7bb49de8a4a",
+      "date": "2026-12-24",
+      "time": "23:07 UTC",
+      "prompt": "A person wearing the chestnut tall boot from the reference pictures, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel. Only the legs from just below the knee down to the feet are in the picture; the person wears a dark green wool skirt that ends just below the knee, standing with one foot half a step ahead. Both shoes are complete and clearly seen, in proportion to the legs, in the middle of the picture. Low camera near the ground, 85 mm lens, f/8. The person stands on the blue paper. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real fashion catalogue photograph, natural cloth folds, natural skin. No face, no upper body, no hands, no text, no logo.",
+      "pictures": [
+        "merlin-chestnut-worn-1600.webp",
+        "merlin-chestnut-worn-480.webp",
+        "merlin-chestnut-worn-960.webp"
+      ],
+      "sha256": "a05a30b64afa18a68f76dbccd6e9c0bce2904128bba092642542a9ad0f6be6f9"
+    },
+    {
+      "file": "plover-chestnut-pair.png",
+      "shows": "Plover, moccasin in chestnut: the pair",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "43a64fab-4731-4268-9dc5-68d7ca57909c",
+      "date": "2026-12-24",
+      "time": "22:43 UTC",
+      "prompt": "Edit the first picture: keep it exactly as it is (the same pair, the same shapes, seams, stitches, creases, positions, framing, the pale blue paper, the light and the shadows) and change only the colours of both shoes, so that they are the shoe in the second picture: the same leather colour, laces, thread, welt, sole and heel colours as there. Do not add or remove any part of the shoes. Photograph with natural highlights on the leather. No text, no logo.",
+      "pictures": [
+        "plover-chestnut-pair-1600.webp",
+        "plover-chestnut-pair-480.webp",
+        "plover-chestnut-pair-960.webp"
+      ],
+      "sha256": "2a8cb5df70465bf47267abb791978e30476f22a6f5502c62bf6faeabfef20432"
+    },
+    {
+      "file": "plover-chestnut-side.png",
+      "shows": "Plover, moccasin in chestnut: from the side",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "seedream_5_5",
+      "job": "340b1275-dada-4475-9f50-cd52f8939b2d",
+      "date": "2026-12-24",
+      "time": "22:39 UTC",
+      "prompt": "Change only the colour of the leather in the first picture. The same shoe, made in chestnut brown grained leather with a chestnut cord; keep the off-white hand stitches and the honey-coloured sole. Match the leather colour to the shoe in the second picture. Everything else stays exactly as it is in the first picture: the shape, every seam, stitch, eyelet, strap and crease, the size and position of the shoe, the pale blue paper, the light and the shadow. It must look like a photograph of a real shoe, with natural highlights on the leather. No text, no logo.",
+      "pictures": [
+        "plover-chestnut-side-1600.webp",
+        "plover-chestnut-side-2000.webp",
+        "plover-chestnut-side-480.webp",
+        "plover-chestnut-side-960.webp"
+      ],
+      "sha256": "89bc7a30e52c10711c0cccdc26e29a74ba2b2ae381d6860c4ae4848658c06fee"
+    },
+    {
+      "file": "plover-chestnut-worn.png",
+      "shows": "Plover, moccasin in chestnut: worn, no face",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "87b13aa7-4413-4474-ab5d-b7693df50a83",
+      "date": "2026-12-24",
+      "time": "23:07 UTC",
+      "prompt": "A person wearing the chestnut moccasin from the reference pictures, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel. Only the legs from just below the knee down to the feet are in the picture; the person wears rolled light blue cotton trousers and bare ankles, taking a step to the left. Both shoes are complete and clearly seen, in proportion to the legs, in the middle of the picture. Low camera near the ground, 85 mm lens, f/8. The person stands on the blue paper. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real fashion catalogue photograph, natural cloth folds, natural skin. No face, no upper body, no hands, no text, no logo.",
+      "pictures": [
+        "plover-chestnut-worn-1600.webp",
+        "plover-chestnut-worn-480.webp",
+        "plover-chestnut-worn-960.webp"
+      ],
+      "sha256": "2c3527e56a27860d7868212232663a47a4b5651abec2b649fc2b4cd6dbbd49c5"
+    },
+    {
+      "file": "plover-stone-near.png",
+      "shows": "Plover, moccasin in stone: close up",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "7039c942-47c7-49bd-ac5a-9018f4ff4e64",
+      "date": "2026-12-24",
+      "time": "22:42 UTC",
+      "prompt": "Very close macro photograph of the moccasin from the first reference picture, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel: only the front half of the shoe seen from the side and slightly above, the seam where the leather meets the sole running diagonally through the picture, showing leather pores and every stitch. 100 mm macro lens, f/8. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real product photograph, everything sharp, visible leather grain, small natural creases, true colours. No text, no letters, no logo, no label, no other objects.",
+      "pictures": [
+        "plover-stone-near-1600.webp",
+        "plover-stone-near-480.webp",
+        "plover-stone-near-960.webp"
+      ],
+      "sha256": "6f508a6d09032526ac180ea325893d795cce33bd75d61f60a6e4f71e4925e8d9"
+    },
+    {
+      "file": "plover-stone-pair.png",
+      "shows": "Plover, moccasin in stone: the pair",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "d9510813-3146-4ac0-a4f1-d02d17c70547",
+      "date": "2026-12-24",
+      "time": "22:40 UTC",
+      "prompt": "A matching pair of the moccasin from the first reference picture, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel. Left and right shoe stand side by side on the paper, turned three-quarters towards the camera, toes pointing to the lower left, the nearer shoe slightly ahead. Camera looks down at about 35 degrees from the front left, 85 mm lens, f/11. The pair fills about 75 percent of the frame width, whole pair in frame, centred. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real product photograph, everything sharp, visible leather grain, small natural creases, true colours. No text, no letters, no logo, no label, no other objects.",
+      "pictures": [
+        "plover-stone-pair-1600.webp",
+        "plover-stone-pair-480.webp",
+        "plover-stone-pair-960.webp"
+      ],
+      "sha256": "a09acee7d0647609d8584f076605f685db028719b6d41fc879a04afa0cb88a7e"
+    },
+    {
+      "file": "plover-stone-side.png",
+      "shows": "Plover, moccasin in stone: from the side",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "782ccb19-9a11-47db-b615-7d8669d6f0eb",
+      "date": "2026-12-24",
+      "time": "22:38 UTC",
+      "prompt": "Catalogue photograph for a shoe shop. Take only the place from the first reference picture: the same seamless pale sky blue paper with no horizon, the same hard clear sun from the upper left, the same crisp dark blue shadow falling to the right of the heel and under the sole, the same 100 mm lens at f/11, the same camera height and distance, the same framing. The shoe is a different one: a soft moccasin in stone colour (pale warm greige) grained leather, low cut, a gathered apron seam sewn by hand with thick off-white thread around the toe, a thin leather cord threaded through the collar and tied in front in a small knot with two short ends, unlined, on a thin flexible honey-coloured rubber sole that turns up slightly at the heel. ONE single shoe, exact side profile of its outer side, toe pointing left, standing flat and upright on the paper, seen side-on, the sole at the same height in the picture as in the reference, the shoe as long as in the reference. Real photograph: visible leather pores, small natural creases, real stitches, true colours, everything sharp. No text, no letters, no logo, no label, no props.",
+      "pictures": [
+        "plover-stone-side-1600.webp",
+        "plover-stone-side-2000.webp",
+        "plover-stone-side-480.webp",
+        "plover-stone-side-960.webp"
+      ],
+      "sha256": "477df9768ddfc54e0892bef488c24cff6a16b2cddabcfe79984f4ae60ec59450"
+    },
+    {
+      "file": "plover-stone-top.png",
+      "shows": "Plover, moccasin in stone: from above",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "0039cae3-20ce-4446-aa2e-148cbcf31108",
+      "date": "2026-12-24",
+      "time": "22:42 UTC",
+      "prompt": "A matching pair of the moccasin from the first reference picture, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel, seen from directly above. Left shoe on the left and right shoe on the right, mirror images of each other, a small gap between them, toes pointing to the top of the picture, standing on their soles. Camera straight down, 85 mm lens, f/11. The pair fills about 78 percent of the frame height. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real product photograph, everything sharp, visible leather grain, small natural creases, true colours. No text, no letters, no logo, no label, no other objects.",
+      "pictures": [
+        "plover-stone-top-1600.webp",
+        "plover-stone-top-480.webp",
+        "plover-stone-top-960.webp"
+      ],
+      "sha256": "f3be19d0c2b1944eb4d65ce8ec029f60f42e24000b98796dd7653fdcc86c6260"
+    },
+    {
+      "file": "plover-stone-worn.png",
+      "shows": "Plover, moccasin in stone: worn, no face",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "79511546-664c-47aa-9812-74f5445042ed",
+      "date": "2026-12-24",
+      "time": "22:45 UTC",
+      "prompt": "A person wearing the moccasin from the first reference picture, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel. Only the legs from just below the knee down to the feet are in the picture; the person wears rolled white linen trousers and bare ankles, standing relaxed. Both shoes are complete and clearly seen, in proportion to the legs, in the middle of the picture. Low camera near the ground, 85 mm lens, f/8. The person stands on the blue paper. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real fashion catalogue photograph, natural cloth folds, natural skin. No face, no upper body, no hands, no text, no logo.",
+      "pictures": [
+        "plover-stone-worn-1600.webp",
+        "plover-stone-worn-480.webp",
+        "plover-stone-worn-960.webp"
+      ],
+      "sha256": "fc2da94b0106d474168cf84d3a3f2a8dd0ecfe2d52dc93d94867385a7e811d1e"
+    },
+    {
+      "file": "resole.png",
+      "shows": "Two hands put a new sole on Wren",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "85c289db-0cd9-41ec-b611-6c75a05b0d47",
+      "date": "2026-12-24",
+      "time": "22:45 UTC",
+      "prompt": "Two hands of a shoemaker, no face, only the forearms with rolled sleeves of a grey cotton work shirt, hold the chestnut derby shoe from the first reference picture upside down above the paper and press a new amber crepe sole onto it. An old worn crepe sole lies beside it on the paper. The shoe is exactly the same model as in the reference. 85 mm lens, f/8, seen slightly from above. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real hands with five fingers each, natural skin, a little glue dust. No text, no letters, no logo.",
+      "pictures": [
+        "resole-1600.webp",
+        "resole-480.webp",
+        "resole-960.webp"
+      ],
+      "sha256": "3cf5fdab8f36870ba0543086922c93600d673fc2a4c9eb8f1299c8d4d3d5244c"
+    },
+    {
+      "file": "rook-black-pair.png",
+      "shows": "Rook, chelsea boot in black: the pair",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "f374dca5-05e8-4715-95b6-db906f24d6f2",
+      "date": "2026-12-24",
+      "time": "22:40 UTC",
+      "prompt": "A matching pair of the Chelsea boot from the first reference picture, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel. Left and right shoe stand side by side on the paper, turned three-quarters towards the camera, toes pointing to the lower left, the nearer shoe slightly ahead. Camera looks down at about 35 degrees from the front left, 85 mm lens, f/11. The pair fills about 75 percent of the frame width, whole pair in frame, centred. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real product photograph, everything sharp, visible leather grain, small natural creases, true colours. No text, no letters, no logo, no label, no other objects.",
+      "pictures": [
+        "rook-black-pair-1600.webp",
+        "rook-black-pair-480.webp",
+        "rook-black-pair-960.webp"
+      ],
+      "sha256": "81b1f7a21fc4372b9038a2ec17e4470f9694750553cfcd53b8c04155700a5058"
+    },
+    {
+      "file": "rook-black-side.png",
+      "shows": "Rook, chelsea boot in black: from the side",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "cac3c9b0-9482-4752-95ea-c9a588ae001f",
+      "date": "2026-12-24",
+      "time": "22:38 UTC",
+      "prompt": "Catalogue photograph for a shoe shop. Take only the place from the first reference picture: the same seamless pale sky blue paper with no horizon, the same hard clear sun from the upper left, the same crisp dark blue shadow falling to the right of the heel and under the sole, the same 100 mm lens at f/11, the same camera height and distance, the same framing. The shoe is a different one: a Chelsea boot, ankle high (shaft about 14 cm above the sole), in smooth black calf leather with a soft shine, almond-round plain toe, one curved elastic panel in charcoal grey rib on the side shaped like a narrow U, one black leather pull loop at the back, a stitched black welt, a black rubber sole 1.5 cm thick with a low stacked heel. ONE single shoe, exact side profile of its outer side, toe pointing left, standing flat and upright on the paper, seen side-on, the sole at the same height in the picture as in the reference, the shoe as long as in the reference. Real photograph: visible leather pores, small natural creases, real stitches, true colours, everything sharp. No text, no letters, no logo, no label, no props.",
+      "pictures": [
+        "rook-black-side-1600.webp",
+        "rook-black-side-2000.webp",
+        "rook-black-side-480.webp",
+        "rook-black-side-960.webp"
+      ],
+      "sha256": "868ebb7b69725ad37d0d0fa07f161fdf4f430bc98c6ab3878fc4658605397962"
+    },
+    {
+      "file": "rook-black-sole.png",
+      "shows": "Rook, chelsea boot in black: one shoe turned over",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "0977624c-e385-450f-a3fc-7ed419ff80a7",
+      "date": "2026-12-24",
+      "time": "22:42 UTC",
+      "prompt": "A matching pair of the Chelsea boot from the first reference picture, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel. One shoe stands on the paper in side view in the lower half of the picture. The other shoe leans upright behind it with its underside turned to the camera, so the complete sole is visible from toe to heel: clean, new, plain, with a simple even tread that suits this sole, without any letters or marks. 85 mm lens, f/11, camera slightly above. Everything inside the frame. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real product photograph, everything sharp, visible leather grain, small natural creases, true colours. No text, no letters, no logo, no label, no other objects.",
+      "pictures": [
+        "rook-black-sole-1600.webp",
+        "rook-black-sole-480.webp",
+        "rook-black-sole-960.webp",
+        "rook-black-sole-up-1600.webp",
+        "rook-black-sole-up-480.webp",
+        "rook-black-sole-up-960.webp"
+      ],
+      "sha256": "5702907aa109e75c21c92f9ac3e14e943c53da124793a51825e4c825a933f7e3"
+    },
+    {
+      "file": "rook-black-worn.png",
+      "shows": "Rook, chelsea boot in black: worn, no face",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "7062a022-a560-4874-af01-ecafb277ee0f",
+      "date": "2026-12-24",
+      "time": "22:40 UTC",
+      "prompt": "A person wearing the Chelsea boot from the first reference picture, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel. Only the legs from just below the knee down to the feet are in the picture; the person wears slim ecru cotton trousers that end just above the boots, walking to the left, the back heel lifting. Both shoes are complete and clearly seen, in proportion to the legs, in the middle of the picture. Low camera near the ground, 85 mm lens, f/8. The person stands on the blue paper. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real fashion catalogue photograph, natural cloth folds, natural skin. No face, no upper body, no hands, no text, no logo.",
+      "pictures": [
+        "rook-black-worn-1600.webp",
+        "rook-black-worn-480.webp",
+        "rook-black-worn-960.webp"
+      ],
+      "sha256": "def9685b7fa8c8b15f283946f0251e43d4ee45feaef1ec509b2953e50807c86c"
+    },
+    {
+      "file": "rook-chestnut-pair.png",
+      "shows": "Rook, chelsea boot in chestnut: the pair",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "92385dab-24a4-4e24-bbd9-5ee396c989a9",
+      "date": "2026-12-24",
+      "time": "22:43 UTC",
+      "prompt": "Edit the first picture: keep it exactly as it is (the same pair, the same shapes, seams, stitches, creases, positions, framing, the pale blue paper, the light and the shadows) and change only the colours of both shoes, so that they are the shoe in the second picture: the same leather colour, laces, thread, welt, sole and heel colours as there. Do not add or remove any part of the shoes. Photograph with natural highlights on the leather. No text, no logo.",
+      "pictures": [
+        "rook-chestnut-pair-1600.webp",
+        "rook-chestnut-pair-480.webp",
+        "rook-chestnut-pair-960.webp"
+      ],
+      "sha256": "37b29bd83f94342356ea2d8b5b26edcee824496e4fbf2dc4ab06fb0b465a6dcd"
+    },
+    {
+      "file": "rook-chestnut-side.png",
+      "shows": "Rook, chelsea boot in chestnut: from the side",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "seedream_5_5",
+      "job": "28a1b189-018c-4745-94a6-c4431673bfee",
+      "date": "2026-12-24",
+      "time": "22:39 UTC",
+      "prompt": "Change only the colour of the leather in the first picture. The same shoe, made in chestnut brown leather with dark brown elastic, a chestnut pull loop, a brown welt and a dark brown rubber sole. Match the leather colour to the shoe in the second picture. Everything else stays exactly as it is in the first picture: the shape, every seam, stitch, eyelet, strap and crease, the size and position of the shoe, the pale blue paper, the light and the shadow. It must look like a photograph of a real shoe, with natural highlights on the leather. No text, no logo.",
+      "pictures": [
+        "rook-chestnut-side-1600.webp",
+        "rook-chestnut-side-2000.webp",
+        "rook-chestnut-side-480.webp",
+        "rook-chestnut-side-960.webp"
+      ],
+      "sha256": "0f4fd2349c4c660f06e6fb370e648c124c562d0e6c83d224067990961aaa404d"
+    },
+    {
+      "file": "rook-chestnut-worn.png",
+      "shows": "Rook, chelsea boot in chestnut: worn, no face",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "3ec7b34b-e70e-49b0-a5a5-0e4d54a1df03",
+      "date": "2026-12-24",
+      "time": "23:07 UTC",
+      "prompt": "A person wearing the chestnut Chelsea boot from the reference pictures, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel. Only the legs from just below the knee down to the feet are in the picture; the person wears straight dark indigo jeans that end just above the boots, standing with one foot half a step ahead. Both shoes are complete and clearly seen, in proportion to the legs, in the middle of the picture. Low camera near the ground, 85 mm lens, f/8. The person stands on the blue paper. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real fashion catalogue photograph, natural cloth folds, natural skin. No face, no upper body, no hands, no text, no logo.",
+      "pictures": [
+        "rook-chestnut-worn-1600.webp",
+        "rook-chestnut-worn-480.webp",
+        "rook-chestnut-worn-960.webp"
+      ],
+      "sha256": "c3e64f31158b6914040ce2d4a800473c2636fabdb228ed3197f0a182451ce65a"
+    },
+    {
+      "file": "swift-black-pair.png",
+      "shows": "Swift, trainer in black: the pair",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "1600f508-e50e-45ad-8ef2-2cd0a0d07d23",
+      "date": "2026-12-24",
+      "time": "22:43 UTC",
+      "prompt": "Edit the first picture: keep it exactly as it is (the same pair, the same shapes, seams, stitches, creases, positions, framing, the pale blue paper, the light and the shadows) and change only the colours of both shoes, so that they are the shoe in the second picture: the same leather colour, laces, thread, welt, sole and heel colours as there. Do not add or remove any part of the shoes. Photograph with natural highlights on the leather. No text, no logo.",
+      "pictures": [
+        "swift-black-pair-1600.webp",
+        "swift-black-pair-480.webp",
+        "swift-black-pair-960.webp"
+      ],
+      "sha256": "abfc29bb16df3260934fad2dca01df2f81e580a8075ba27794eba6b09748d7b8"
+    },
+    {
+      "file": "swift-black-side.png",
+      "shows": "Swift, trainer in black: from the side",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "seedream_5_5",
+      "job": "f3ffca51-e769-49d8-ba0f-6615de23bbb4",
+      "date": "2026-12-24",
+      "time": "22:39 UTC",
+      "prompt": "Change only the colour of the leather in the first picture. The same shoe, made in smooth black leather with black laces and a black heel tab; keep the honey brown gum sole. Match the leather colour to the shoe in the second picture. Everything else stays exactly as it is in the first picture: the shape, every seam, stitch, eyelet, strap and crease, the size and position of the shoe, the pale blue paper, the light and the shadow. It must look like a photograph of a real shoe, with natural highlights on the leather. No text, no logo.",
+      "pictures": [
+        "swift-black-side-1600.webp",
+        "swift-black-side-2000.webp",
+        "swift-black-side-480.webp",
+        "swift-black-side-960.webp"
+      ],
+      "sha256": "dd5b93e0cfe7a262d650120f0a27238bf721c02f09fe282c9ae9f95f607cfd55"
+    },
+    {
+      "file": "swift-black-worn.png",
+      "shows": "Swift, trainer in black: worn, no face",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "ba3357a0-efed-4f89-b4d0-c1e451c33d41",
+      "date": "2026-12-24",
+      "time": "23:07 UTC",
+      "prompt": "A person wearing the black trainer from the reference pictures, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel. Only the legs from just below the knee down to the feet are in the picture; the person wears light grey cotton trousers that end above the ankle and white cotton socks, standing relaxed. Both shoes are complete and clearly seen, in proportion to the legs, in the middle of the picture. Low camera near the ground, 85 mm lens, f/8. The person stands on the blue paper. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real fashion catalogue photograph, natural cloth folds, natural skin. No face, no upper body, no hands, no text, no logo.",
+      "pictures": [
+        "swift-black-worn-1600.webp",
+        "swift-black-worn-480.webp",
+        "swift-black-worn-960.webp"
+      ],
+      "sha256": "9882a48876488d5dfbf3fd931aa7d24cfb6885f8cc06b8e20f95d0c311c29434"
+    },
+    {
+      "file": "swift-stone-pair.png",
+      "shows": "Swift, trainer in stone: the pair",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "022fb8d7-81b1-4802-8f8f-3323e5426e4e",
+      "date": "2026-12-24",
+      "time": "22:40 UTC",
+      "prompt": "A matching pair of the trainer from the first reference picture, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel. Left and right shoe stand side by side on the paper, turned three-quarters towards the camera, toes pointing to the lower left, the nearer shoe slightly ahead. Camera looks down at about 35 degrees from the front left, 85 mm lens, f/11. The pair fills about 75 percent of the frame width, whole pair in frame, centred. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real product photograph, everything sharp, visible leather grain, small natural creases, true colours. No text, no letters, no logo, no label, no other objects.",
+      "pictures": [
+        "swift-stone-pair-1600.webp",
+        "swift-stone-pair-480.webp",
+        "swift-stone-pair-960.webp"
+      ],
+      "sha256": "926ebab1596220ff46c6d22effe7e5d8bcf8aaa30a479db95b3b26634210e0ea"
+    },
+    {
+      "file": "swift-stone-side.png",
+      "shows": "Swift, trainer in stone: from the side",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "949ce16b-33b0-430e-b5be-27c01a4201d5",
+      "date": "2026-12-24",
+      "time": "22:38 UTC",
+      "prompt": "Catalogue photograph for a shoe shop. Take only the place from the first reference picture: the same seamless pale sky blue paper with no horizon, the same hard clear sun from the upper left, the same crisp dark blue shadow falling to the right of the heel and under the sole, the same 100 mm lens at f/11, the same camera height and distance, the same framing. The shoe is a different one: a plain low trainer in smooth stone colour (pale warm off-white greige) leather, clean upper with one single curved seam behind the lacing, five pairs of eyelets punched in the leather, flat laces in the same stone colour tied in a small bow, a small heel tab in tan leather, a flat even gum rubber cup sole in honey brown with one line of side stitching, completely plain sides without stripes or marks. ONE single shoe, exact side profile of its outer side, toe pointing left, standing flat and upright on the paper, seen side-on, the sole at the same height in the picture as in the reference, the shoe as long as in the reference. Real photograph: visible leather pores, small natural creases, real stitches, true colours, everything sharp. No text, no letters, no logo, no label, no props.",
+      "pictures": [
+        "swift-stone-side-1600.webp",
+        "swift-stone-side-2000.webp",
+        "swift-stone-side-480.webp",
+        "swift-stone-side-960.webp"
+      ],
+      "sha256": "43b5687e6330f083d266f2a4e4aecfb6d8382fc259529a97cdf661c9cdd37de2"
+    },
+    {
+      "file": "swift-stone-sole.png",
+      "shows": "Swift, trainer in stone: one shoe turned over",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "6cf23c27-9e99-4249-9bee-ba32d6658595",
+      "date": "2026-12-24",
+      "time": "22:42 UTC",
+      "prompt": "A matching pair of the trainer from the first reference picture, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel. One shoe stands on the paper in side view in the lower half of the picture. The other shoe leans upright behind it with its underside turned to the camera, so the complete sole is visible from toe to heel: clean, new, plain, with a simple even tread that suits this sole, without any letters or marks. 85 mm lens, f/11, camera slightly above. Everything inside the frame. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real product photograph, everything sharp, visible leather grain, small natural creases, true colours. No text, no letters, no logo, no label, no other objects.",
+      "pictures": [
+        "swift-stone-sole-1600.webp",
+        "swift-stone-sole-480.webp",
+        "swift-stone-sole-960.webp",
+        "swift-stone-sole-up-1600.webp",
+        "swift-stone-sole-up-480.webp",
+        "swift-stone-sole-up-960.webp"
+      ],
+      "sha256": "2b7d1151ee5e68702d556cad56c0d893e20a119c8eb823dee22728d01a4d4d3c"
+    },
+    {
+      "file": "swift-stone-worn.png",
+      "shows": "Swift, trainer in stone: worn, no face",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "2a1e1ab7-544e-40a5-923d-fa92a1477173",
+      "date": "2026-12-24",
+      "time": "22:40 UTC",
+      "prompt": "A person wearing the trainer from the first reference picture, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel. Only the legs from just below the knee down to the feet are in the picture; the person wears wide navy cotton trousers that end above the ankle and white cotton socks, walking to the left. Both shoes are complete and clearly seen, in proportion to the legs, in the middle of the picture. Low camera near the ground, 85 mm lens, f/8. The person stands on the blue paper. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real fashion catalogue photograph, natural cloth folds, natural skin. No face, no upper body, no hands, no text, no logo.",
+      "pictures": [
+        "swift-stone-worn-1600.webp",
+        "swift-stone-worn-480.webp",
+        "swift-stone-worn-960.webp"
+      ],
+      "sha256": "9889aae0a6ec52c5c6e0519d36129d7cbc116e00f6d83f8783a997e1e11b9d50"
+    },
+    {
+      "file": "wren-black-pair.png",
+      "shows": "Wren, derby shoe in black: the pair",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "c3faecf1-b98c-499c-828a-5df717304ad0",
+      "date": "2026-12-24",
+      "time": "22:43 UTC",
+      "prompt": "Edit the first picture: keep it exactly as it is (the same pair, the same shapes, seams, stitches, creases, positions, framing, the pale blue paper, the light and the shadows) and change only the colours of both shoes, so that they are the shoe in the second picture: the same leather colour, laces, thread, welt, sole and heel colours as there. Do not add or remove any part of the shoes. Photograph with natural highlights on the leather. No text, no logo.",
+      "pictures": [
+        "wren-black-pair-1600.webp",
+        "wren-black-pair-480.webp",
+        "wren-black-pair-960.webp"
+      ],
+      "sha256": "da2bb9297b33725b3fcb6e80c987dbcc8ce1c1f5368c4e74d124b41ff989dd57"
+    },
+    {
+      "file": "wren-black-side.png",
+      "shows": "Wren, derby shoe in black: from the side",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "seedream_5_5",
+      "job": "c32ade29-591f-4534-b037-a84a354a39d9",
+      "date": "2026-12-24",
+      "time": "22:39 UTC",
+      "prompt": "Change only the colour of the leather in the first picture. The same shoe, made in smooth black leather with black laces and black thread; keep the amber crepe sole and make the thin welt strip black. Match the leather colour to the shoe in the second picture. Everything else stays exactly as it is in the first picture: the shape, every seam, stitch, eyelet, strap and crease, the size and position of the shoe, the pale blue paper, the light and the shadow. It must look like a photograph of a real shoe, with natural highlights on the leather. No text, no logo.",
+      "pictures": [
+        "wren-black-side-1600.webp",
+        "wren-black-side-2000.webp",
+        "wren-black-side-480.webp",
+        "wren-black-side-960.webp"
+      ],
+      "sha256": "261cab61ad703fd51bef5f819ba5b72a0fc5305d265f2b1cc4edaa69f3b8bb35"
+    },
+    {
+      "file": "wren-black-worn.png",
+      "shows": "Wren, derby shoe in black: worn, no face",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "d07a8381-a35c-4851-b156-024a436a115c",
+      "date": "2026-12-24",
+      "time": "23:07 UTC",
+      "prompt": "A person wearing the black derby shoe from the reference pictures, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel. Only the legs from just below the knee down to the feet are in the picture; the person wears straight charcoal wool trousers ending at the ankle and thin grey socks, walking to the left. Both shoes are complete and clearly seen, in proportion to the legs, in the middle of the picture. Low camera near the ground, 85 mm lens, f/8. The person stands on the blue paper. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real fashion catalogue photograph, natural cloth folds, natural skin. No face, no upper body, no hands, no text, no logo.",
+      "pictures": [
+        "wren-black-worn-1600.webp",
+        "wren-black-worn-480.webp",
+        "wren-black-worn-960.webp"
+      ],
+      "sha256": "e3403e982d58717fe474e4ab1c0f6dc49dbf6b4f27917ae44059016fd0a37c59"
+    },
+    {
+      "file": "wren-chestnut-near.png",
+      "shows": "Wren, derby shoe in chestnut: close up",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "5b0bdb13-514c-4f16-b7bf-471370a55a68",
+      "date": "2026-12-24",
+      "time": "22:42 UTC",
+      "prompt": "Very close macro photograph of the derby shoe from the first reference picture, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel: only the front half of the shoe seen from the side and slightly above, the seam where the leather meets the sole running diagonally through the picture, showing leather pores and every stitch. 100 mm macro lens, f/8. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real product photograph, everything sharp, visible leather grain, small natural creases, true colours. No text, no letters, no logo, no label, no other objects.",
+      "pictures": [
+        "wren-chestnut-near-1600.webp",
+        "wren-chestnut-near-480.webp",
+        "wren-chestnut-near-960.webp"
+      ],
+      "sha256": "99c5fde83462a8bbd818651c1eb3e4f116bef75ff04aa50f07946f3bb64763fe"
+    },
+    {
+      "file": "wren-chestnut-pair.png",
+      "shows": "Wren, derby shoe in chestnut: the pair",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "6ac3886e-9f0a-487c-866c-ec959f2399dc",
+      "date": "2026-12-24",
+      "time": "22:40 UTC",
+      "prompt": "A matching pair of the derby shoe from the first reference picture, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel. Left and right shoe stand side by side on the paper, turned three-quarters towards the camera, toes pointing to the lower left, the nearer shoe slightly ahead. Camera looks down at about 35 degrees from the front left, 85 mm lens, f/11. The pair fills about 75 percent of the frame width, whole pair in frame, centred. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real product photograph, everything sharp, visible leather grain, small natural creases, true colours. No text, no letters, no logo, no label, no other objects.",
+      "pictures": [
+        "wren-chestnut-pair-1600.webp",
+        "wren-chestnut-pair-480.webp",
+        "wren-chestnut-pair-960.webp"
+      ],
+      "sha256": "0fd79e9aa688c9187579f6615b0735c7b5795ea606efc2c1e7f0f4b7bf783bdc"
+    },
+    {
+      "file": "wren-chestnut-side.png",
+      "shows": "Wren, derby shoe in chestnut: from the side",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "7da6f12e-b113-42cd-b147-fa5ac9930641",
+      "date": "2026-12-24",
+      "time": "22:36 UTC",
+      "prompt": "Catalogue photograph of ONE single shoe, the same chestnut derby as in the reference picture: same smooth chestnut brown leather, three pairs of eyelets, dark brown waxed laces tied in a small bow, plain toe, stitched welt, amber crepe rubber sole. Exact side profile of the outer side, toe pointing left, heel right, sole flat on the ground, seen perfectly side-on. The whole shoe is in the frame, centred, filling about 74 percent of the picture width, with clear space above. Ground and background are one seamless sweep of pale sky blue paper, the same blue as the reference, plain and even, no horizon line. Hard clear sunlight from the upper left behind the camera, one crisp short shadow on the paper to the right of the heel and under the sole. Photographed with a 100 mm macro lens at f/11, camera 20 cm above the ground, everything sharp. Real leather grain, small natural creases, real stitches. Natural colour, no filter. No second shoe, no props, no text, no letters, no logo.",
+      "pictures": [
+        "wren-chestnut-side-1600.webp",
+        "wren-chestnut-side-2000.webp",
+        "wren-chestnut-side-480.webp",
+        "wren-chestnut-side-960.webp"
+      ],
+      "sha256": "c867b11154551bc76fad7313ab867ae60e96b2777771a39b6576f3680b807808"
+    },
+    {
+      "file": "wren-chestnut-sole.png",
+      "shows": "Wren, derby shoe in chestnut: one shoe turned over",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "3e8ec299-d6dd-4097-a61f-91f6112918d8",
+      "date": "2026-12-24",
+      "time": "22:42 UTC",
+      "prompt": "A matching pair of the derby shoe from the first reference picture, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel. One shoe stands on the paper in side view in the lower half of the picture. The other shoe leans upright behind it with its underside turned to the camera, so the complete sole is visible from toe to heel: clean, new, plain, with a simple even tread that suits this sole, without any letters or marks. 85 mm lens, f/11, camera slightly above. Everything inside the frame. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real product photograph, everything sharp, visible leather grain, small natural creases, true colours. No text, no letters, no logo, no label, no other objects.",
+      "pictures": [
+        "wren-chestnut-sole-1600.webp",
+        "wren-chestnut-sole-480.webp",
+        "wren-chestnut-sole-960.webp",
+        "wren-chestnut-sole-up-1600.webp",
+        "wren-chestnut-sole-up-480.webp",
+        "wren-chestnut-sole-up-960.webp"
+      ],
+      "sha256": "0b3b7b25b96e7df929b75a3652229ef306690ddbeae75a55e6f5c295e556aef2"
+    },
+    {
+      "file": "wren-chestnut-top.png",
+      "shows": "Wren, derby shoe in chestnut: from above",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "6edae0ad-c18d-4903-991d-53a91c7a8378",
+      "date": "2026-12-24",
+      "time": "22:42 UTC",
+      "prompt": "A matching pair of the derby shoe from the first reference picture, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel, seen from directly above. Left shoe on the left and right shoe on the right, mirror images of each other, a small gap between them, toes pointing to the top of the picture, standing on their soles. Camera straight down, 85 mm lens, f/11. The pair fills about 78 percent of the frame height. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real product photograph, everything sharp, visible leather grain, small natural creases, true colours. No text, no letters, no logo, no label, no other objects.",
+      "pictures": [
+        "wren-chestnut-top-1600.webp",
+        "wren-chestnut-top-480.webp",
+        "wren-chestnut-top-960.webp"
+      ],
+      "sha256": "2f77d05e68b7f9b7e3066b1aeb1fd1caab24f777123d1e1ec8704774f89f8382"
+    },
+    {
+      "file": "wren-chestnut-worn.png",
+      "shows": "Wren, derby shoe in chestnut: worn, no face",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "e8e55b97-1c8a-4de9-bbab-3344bea18d43",
+      "date": "2026-12-24",
+      "time": "22:40 UTC",
+      "prompt": "A person wearing the derby shoe from the first reference picture, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel. Only the legs from just below the knee down to the feet are in the picture; the person wears straight dark indigo jeans with one turn-up and ecru cotton socks, standing relaxed, one foot half a step ahead. Both shoes are complete and clearly seen, in proportion to the legs, in the middle of the picture. Low camera near the ground, 85 mm lens, f/8. The person stands on the blue paper. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real fashion catalogue photograph, natural cloth folds, natural skin. No face, no upper body, no hands, no text, no logo.",
+      "pictures": [
+        "wren-chestnut-worn-1600.webp",
+        "wren-chestnut-worn-480.webp",
+        "wren-chestnut-worn-960.webp"
+      ],
+      "sha256": "df2b84a1bc57eb3e1210d32631cef98cc323ce7663704c13fc91b6c9db51e380"
+    },
+    {
+      "file": "wren-oxblood-pair.png",
+      "shows": "Wren, derby shoe in ox-blood: the pair",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "23c30cd7-10f9-4047-9877-07bfc26d18f9",
+      "date": "2026-12-24",
+      "time": "22:43 UTC",
+      "prompt": "Edit the first picture: keep it exactly as it is (the same pair, the same shapes, seams, stitches, creases, positions, framing, the pale blue paper, the light and the shadows) and change only the colours of both shoes, so that they are the shoe in the second picture: the same leather colour, laces, thread, welt, sole and heel colours as there. Do not add or remove any part of the shoes. Photograph with natural highlights on the leather. No text, no logo.",
+      "pictures": [
+        "wren-oxblood-pair-1600.webp",
+        "wren-oxblood-pair-480.webp",
+        "wren-oxblood-pair-960.webp"
+      ],
+      "sha256": "cf840c23e8db190d0f47c92d4e4263e9436a331148c91b9ac38f52789a236bd8"
+    },
+    {
+      "file": "wren-oxblood-side.png",
+      "shows": "Wren, derby shoe in ox-blood: from the side",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "seedream_5_5",
+      "job": "9992d534-0203-431d-ab9c-985b87fffda6",
+      "date": "2026-12-24",
+      "time": "22:39 UTC",
+      "prompt": "Change only the colour of the leather in the first picture. The same shoe, made in polished ox-blood leather, a deep wine red, with dark brown laces; keep the amber crepe sole. Match the leather colour to the shoe in the second picture. Everything else stays exactly as it is in the first picture: the shape, every seam, stitch, eyelet, strap and crease, the size and position of the shoe, the pale blue paper, the light and the shadow. It must look like a photograph of a real shoe, with natural highlights on the leather. No text, no logo.",
+      "pictures": [
+        "wren-oxblood-side-1600.webp",
+        "wren-oxblood-side-2000.webp",
+        "wren-oxblood-side-480.webp",
+        "wren-oxblood-side-960.webp"
+      ],
+      "sha256": "3c0ae3832c0a137b08cf91639b0c951b9dffece59cda96c9835899e18c8d5208"
+    },
+    {
+      "file": "wren-oxblood-worn.png",
+      "shows": "Wren, derby shoe in ox-blood: worn, no face",
+      "made": "generated",
+      "tool": "Higgsfield",
+      "model": "nano_banana_3",
+      "job": "a94d2c39-6175-409a-820c-6ec3822199da",
+      "date": "2026-12-24",
+      "time": "23:07 UTC",
+      "prompt": "A person wearing the ox-blood derby shoe from the reference pictures, exactly the same model: same leather and colour, same toe shape, same seams, stitches, straps, laces, eyelets, lining, welt, sole and heel. Only the legs from just below the knee down to the feet are in the picture; the person wears wide ecru cotton trousers with a turn-up and navy socks, standing relaxed with one foot half a step ahead. Both shoes are complete and clearly seen, in proportion to the legs, in the middle of the picture. Low camera near the ground, 85 mm lens, f/8. The person stands on the blue paper. Seamless pale sky blue paper below and behind, the same blue as in the reference pictures, no horizon line. Hard clear midday sun from the upper left, crisp dark blue shadows falling to the lower right. Real fashion catalogue photograph, natural cloth folds, natural skin. No face, no upper body, no hands, no text, no logo.",
+      "pictures": [
+        "wren-oxblood-worn-1600.webp",
+        "wren-oxblood-worn-480.webp",
+        "wren-oxblood-worn-960.webp"
+      ],
+      "sha256": "27e4900004e628efb8ef3572a0c65662d582cdd8d73a9b1709810f0734676980"
+    }
+  ]
+}
